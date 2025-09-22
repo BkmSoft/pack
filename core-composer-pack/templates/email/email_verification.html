@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-posta Adresinizi Doğrulayın</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .logo {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .icon {
+            background-color: #ffd700;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #ffffff;
+        }
+        .content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333333;
+            margin-bottom: 20px;
+        }
+        .description {
+            font-size: 16px;
+            color: #666666;
+            margin-bottom: 30px;
+        }
+        .steps {
+            text-align: left;
+            margin: 30px 0;
+        }
+        .step {
+            margin: 15px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+        .step::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+        }
+        .cta-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #ffffff;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 0;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+        .app-section {
+            background-color: #f8f9fa;
+            padding: 30px;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .app-info {
+            flex: 1;
+        }
+        .app-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333333;
+            margin-bottom: 10px;
+        }
+        .app-stores {
+            margin-top: 15px;
+        }
+        .store-button {
+            display: inline-block;
+            margin: 5px 10px 5px 0;
+        }
+        .qr-code {
+            width: 80px;
+            height: 80px;
+            background-color: #333333;
+            margin-right: 20px;
+        }
+        .footer {
+            background-color: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #666666;
+        }
+        .footer-links {
+            margin: 20px 0;
+        }
+        .footer-links a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .social-icons {
+            margin: 20px 0;
+        }
+        .social-icon {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #667eea;
+            border-radius: 50%;
+            margin: 0 5px;
+            text-align: center;
+            line-height: 30px;
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .payment-logos {
+            margin-top: 20px;
+        }
+        .payment-logo {
+            display: inline-block;
+            margin: 0 5px;
+            height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">AuthService</div>
+            <div class="icon">✉️</div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <h1 class="title">E-posta Adresinizi Doğrulayın!</h1>
+            <p class="description">
+                Hesabınızı aktifleştirmek ve güvenli ödeme alabilmek için e-posta adresinizi doğrulayın!
+            </p>
+
+            <div class="steps">
+                <div class="step">E-posta adresinizi doğrulayın</div>
+                <div class="step">Hesap bilgilerinizi tamamlayın</div>
+                <div class="step">Güvenli ödeme almaya başlayın</div>
+                <div class="step">Anında işlemlerinizi gerçekleştirin</div>
+            </div>
+
+            <a href="{{verification_link}}" class="cta-button">
+                E-posta Adresini Doğrula
+            </a>
+        </div>
+
+        <!-- App Download Section -->
+        <div class="app-section">
+            <div class="app-info">
+                <div class="app-title">Hemen Uygulamayı İndirin</div>
+                <div class="app-stores">
+                    <a href="#" class="store-button">
+                        <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=App+Store" alt="App Store" style="height: 40px;">
+                    </a>
+                    <a href="#" class="store-button">
+                        <img src="https://via.placeholder.com/120x40/000000/FFFFFF?text=Google+Play" alt="Google Play" style="height: 40px;">
+                    </a>
+                </div>
+            </div>
+            <div class="qr-code"></div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Bu e-posta otomatik olarak gönderilmiştir ve yanıtlanamaz.</p>
+            <div class="footer-links">
+                <a href="#">Yardım Merkezi</a>
+                <a href="#">İletişim Formu</a>
+                <a href="#">Gizlilik Politikası</a>
+            </div>
+            <p>AuthService - Güvenli Ödeme Çözümleri<br>
+            İstanbul, Türkiye</p>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">in</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">yt</a>
+            </div>
+            
+            <div class="payment-logos">
+                <img src="https://via.placeholder.com/40x20/1A1F71/FFFFFF?text=Visa" alt="Visa" class="payment-logo">
+                <img src="https://via.placeholder.com/40x20/EB001B/FFFFFF?text=MC" alt="Mastercard" class="payment-logo">
+                <img src="https://via.placeholder.com/40x20/006FCF/FFFFFF?text=AE" alt="American Express" class="payment-logo">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
